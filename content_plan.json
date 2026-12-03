@@ -1,144 +1,144 @@
 {
   "lessons": [
     {
-      "chapter": 21,
-      "part": 1,
-      "title": "What are Large Language Models (LLMs) Really? (The Super-Smart Storyteller)",
+      "chapter": "Chapter 21",
+      "part": "Lesson 21",
+      "title": "Fine-Tuning LLMs: Teaching an AI New Tricks (Sending Your AI to Specialized School)",
       "status": "complete",
-      "youtube_id": "yMVaMik2a70"
+      "youtube_id": "Sz5BBAHMPPw"
     },
     {
-      "chapter": 22,
-      "part": 1,
-      "title": "Prompt Engineering: Talking to Your LLM Effectively (Like Giving Clear Instructions to a Genius)",
-      "status": "complete",
-      "youtube_id": "37TVCnn4jVM"
+      "chapter": "Chapter 21",
+      "part": "Lesson 22",
+      "title": "Parameter-Efficient Fine-Tuning (PEFT) and LoRA: Upgrading Your AI on a Budget (Adding Post-it Notes to a Textbook)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 23,
-      "part": 1,
-      "title": "Embeddings: Turning Words into Numbers for AI (Giving AI a Sense of Meaning and Similarity)",
-      "status": "complete",
-      "youtube_id": "4bK10PrcCaQ"
+      "chapter": "Chapter 22",
+      "part": "Lesson 23",
+      "title": "Evaluating AI Outputs: How Do We Know Our AI is Doing a Good Job? (The AI Report Card)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 24,
-      "part": 1,
-      "title": "Vector Databases: Giving Your AI a Super-Fast Memory for Meaning (Like an Index for Ideas, Not Just Words)",
-      "status": "complete",
-      "youtube_id": "8cimpKxU88w"
+      "chapter": "Chapter 22",
+      "part": "Lesson 24",
+      "title": "AI Safety, Guardrails, and Alignment: Keeping Your AI Polite and Safe (Teaching Your AI Good Manners)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 25,
-      "part": 1,
-      "title": "Retrieval-Augmented Generation (RAG): Making Your LLM Factually Accurate (Like an AI with a Research Library)",
-      "status": "complete",
-      "youtube_id": "7JjeIJIjjEc"
+      "chapter": "Chapter 23",
+      "part": "Lesson 25",
+      "title": "Prompt Injection and Security Vulnerabilities: When AI Gets Tricked (The Digital Trojan Horse)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 26,
-      "part": 1,
-      "title": "Introduction to AI Agents: Giving Your AI Tools and Autonomy (AI as a Personal Assistant with a To-Do List)",
-      "status": "complete",
-      "youtube_id": "1j0-OM9bMAs"
+      "chapter": "Chapter 23",
+      "part": "Lesson 26",
+      "title": "Optimizing Latency and Cost in AI Apps: Making AI Fast and Affordable (Squeezing Every Drop of Juice from Your AI Budget)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 27,
-      "part": 1,
-      "title": "Tool Use for AI Agents: Equipping Your AI with Skills (Giving Your AI a Toolbox of Apps)",
-      "status": "complete",
-      "youtube_id": "hto2stc3Gfc"
+      "chapter": "Chapter 24",
+      "part": "Lesson 27",
+      "title": "Local LLMs: Running AI on Your Own Laptop (Your Private AI Brain)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 28,
-      "part": 1,
-      "title": "Planning and Reasoning for AI Agents: How AI Solves Complex Problems (Like an AI Making a Step-by-Step Plan)",
-      "status": "complete",
-      "youtube_id": "QjRQyE54YR0"
+      "chapter": "Chapter 24",
+      "part": "Lesson 28",
+      "title": "Ollama and Llama.cpp: The Easy Way to Run Local Models (Your Personal AI Workshop)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 29,
-      "part": 1,
-      "title": "LangChain: Building Powerful LLM Applications (Like Lego Blocks for AI Projects)",
-      "status": "complete",
-      "youtube_id": "1IEXsMj8BE0"
+      "chapter": "Chapter 25",
+      "part": "Lesson 29",
+      "title": "Diffusion Models: How AI Generates Stunning Images (The AI Artist with an Eraser)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 30,
-      "part": 1,
-      "title": "LangGraph: Orchestrating Complex AI Workflows (Designing a Smart AI's Decision-Making Flowchart)",
-      "status": "complete",
-      "youtube_id": "VfXPs4WBo9w"
+      "chapter": "Chapter 25",
+      "part": "Lesson 30",
+      "title": "Audio and Speech AI: Giving Your Code Ears and a Voice (Talking to Your Computer Like Star Trek)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 31,
-      "part": 1,
-      "title": "Transformers Architecture Deconstructed (Part 1: The Encoder): How AI Understands Language (Like Breaking Down a Translator's Brain)",
-      "status": "complete",
-      "youtube_id": "iacdnSxGg0g"
+      "chapter": "Chapter 26",
+      "part": "Lesson 31",
+      "title": "GraphRAG: Connecting the Dots with Knowledge Graphs (An AI Detective with a Crime Board)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 32,
-      "part": 1,
-      "title": "Transformers Architecture Deconstructed (Part 2: The Decoder & Attention): How AI Generates Language (How the Translator Crafts New Sentences)",
-      "status": "complete",
-      "youtube_id": "d2ujITXVrqU"
+      "chapter": "Chapter 26",
+      "part": "Lesson 32",
+      "title": "Advanced RAG Strategies: Hybrid Search, Re-ranking, and Query Rewriting (Super-charging Your AI's Research Team)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 33,
-      "part": 1,
-      "title": "Attention Mechanisms: The Spotlight of AI Learning (How AI Focuses on Important Information)",
-      "status": "complete",
-      "youtube_id": "onFEckgLuEQ"
+      "chapter": "Chapter 27",
+      "part": "Lesson 33",
+      "title": "Building Autonomous Coding Assistants: AI That Writes Its Own Code (An Intern Who Never Sleeps)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 34,
-      "part": 1,
-      "title": "From BERT to GPT: A Tour of Transformer Models (Family Tree of AI Language Geniuses)",
-      "status": "complete",
-      "youtube_id": "DKPmCV8s9Cw"
+      "chapter": "Chapter 27",
+      "part": "Lesson 34",
+      "title": "Function Calling and Structured Outputs: Making AI Speak JSON (Teaching an AI to Fill Out Forms)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 35,
-      "part": 1,
-      "title": "Multi-Modal AI: Beyond Text - Images, Audio, and More (AI That Can See, Hear, and Talk)",
-      "status": "complete",
-      "youtube_id": "NeYMgyYupFo"
+      "chapter": "Chapter 28",
+      "part": "Lesson 35",
+      "title": "Vector Math Deep Dive: Cosine Similarity and Dimensionality Reduction (Mapping Meaning in Space)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 36,
-      "part": 1,
-      "title": "Introduction to Reinforcement Learning: AI Learning Through Trial and Error (Like Training a Pet with Rewards)",
-      "status": "complete",
-      "youtube_id": "zO8LqCERb2g"
+      "chapter": "Chapter 28",
+      "part": "Lesson 36",
+      "title": "Quantization: Shrinking Giant AI Models Without Losing Their Smarts (Compressing a Genius into a Smartphone)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 37,
-      "part": 1,
-      "title": "RL for AI Agents: Making Agents Learn from Experience (Teaching Your AI to Play Games and Solve Problems)",
-      "status": "complete",
-      "youtube_id": "_FaUmlLpwcs"
+      "chapter": "Chapter 29",
+      "part": "Lesson 37",
+      "title": "Building Real-Time Streaming AI Apps: Websockets and Token Streams (Watching Your AI Think in Real-Time)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 38,
-      "part": 1,
-      "title": "Multi-Agent Systems: When AIs Work Together (Like a Team of AI Specialists)",
-      "status": "complete",
-      "youtube_id": "XHIvgYaNEN0"
+      "chapter": "Chapter 29",
+      "part": "Lesson 38",
+      "title": "Monitoring and Observability for AI: Debugging the Black Box (An X-Ray Machine for Your AI App)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 39,
-      "part": 1,
-      "title": "AI System Design & Architecture: Blueprints for Complex AI (Designing the Engine Room of an AI Super-System)",
-      "status": "complete",
-      "youtube_id": "KUMs32In0X0"
+      "chapter": "Chapter 30",
+      "part": "Lesson 39",
+      "title": "The Future of AI Engineering: Where is the Industry Heading? (Peering Over the Horizon)",
+      "status": "pending",
+      "youtube_id": null
     },
     {
-      "chapter": 40,
-      "part": 1,
-      "title": "Building Scalable AI Applications: From Prototype to Production (Turning Your AI Idea into a Global Service)",
-      "status": "complete",
-      "youtube_id": "mtHG9nFyOPE"
+      "chapter": "Chapter 30",
+      "part": "Lesson 40",
+      "title": "Your Capstone Project: Building a Full-Stack Autonomous AI Product from Scratch (Graduation Day)",
+      "status": "pending",
+      "youtube_id": null
     }
   ]
 }
