@@ -163,6 +163,13 @@ def produce_lesson_videos(lesson):
     return None
 
 
+def mark_lesson_complete(plan: dict, lesson_index: int, video_id: str) -> None:
+    """Mark the processed lesson entry complete by index instead of title scan."""
+    target = plan['lessons'][lesson_index]
+    target['status'] = 'complete'
+    target['youtube_id'] = video_id
+
+
 def main():
     print("🚀 Starting Autonomous AI Course Generator")
     print(f"📁 Current working dir: {os.getcwd()}")
@@ -191,14 +198,8 @@ def main():
             try:
                 video_id = produce_lesson_videos(lesson)
                 if video_id:
-                    for original_lesson in plan['lessons']:
-                        if original_lesson['title'].strip().lower() == lesson['title'].strip().lower():
-                            original_lesson['status'] = 'complete'
-                            original_lesson['youtube_id'] = video_id
-                            print(f"✅ Completed lesson: {lesson['title']}")
-                            break
-                    else:
-                        print(f"⚠️ Could not find lesson in plan to mark as complete: {lesson['title']}")
+                    mark_lesson_complete(plan, lesson_index, video_id)
+                    print(f"✅ Completed lesson: {lesson['title']}")
                 else:
                     print(f"❌ Upload failed (no video ID returned): {lesson['title']}")
                     failed_lessons.append(lesson['title'])
